@@ -1,0 +1,9 @@
+.next
+node_modules
+public
+design
+*.md
+
+# Skills vendorizadas: codigo de terceros, no lo formateamos nosotros.
+# eslint.config.mjs ya las ignora por el mismo motivo.
+.claude
