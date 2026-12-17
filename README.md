@@ -67,6 +67,6 @@ I built this project using **Claude Code** as my AI pair programmer. I defined t
 
 ## Credits
 
-Built by **Renato López**: [GitHub](https://github.com/renaaq) · [LinkedIn](https://linkedin.com/in/renato-lopez-ee727b20309)
+Built by **Renato López**: [GitHub](https://github.com/renaaq) · [LinkedIn](https://linkedin.com/in/renato-lopez-727b20309)
 
 The code is shared for portfolio purposes. The brand name, logos and photos belong to CYPHER CLTH and are not licensed for reuse.
